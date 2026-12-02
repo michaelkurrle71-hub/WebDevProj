@@ -1,0 +1,80 @@
+body {
+  font-family: "Poppins", sans-serif;
+  margin: 50px 50px 0 50px;
+  background-color: #faf9f6;
+  display: flex;
+  flex-direction: column;
+  min-height: 95vh;
+}
+.main {
+  flex: 1;
+}
+
+h1 {
+  font-size: 5rem;
+}
+#h1Color{
+  color: darkblue;
+}
+.tile-image{
+  width: 300px;
+  float: left;
+  margin-right: 50px;
+}
+
+.card{
+  display: inline-block;
+  width: 45%;
+}
+.left{
+  float: left;
+  
+}
+.right{
+  float: right;
+  
+}
+
+footer {
+  text-align: right;
+  color: midnightblue;
+}
+
+@media (max-width: 680px) {
+  .logo {
+    width: 100px;
+  }
+
+  h1 {
+    font-size: 3.5rem;
+    text-align: center;
+  }
+
+  .card {
+    display: block;
+    float: none; 
+    width: 100%;
+  }
+
+  .tile-image {
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    float: none; 
+    margin-right: 0;
+    margin-bottom: 10px;
+  }
+
+  /* Blocksatz nur für Absätze innerhalb der Karten */
+  .card p {
+    text-align: justify;
+    margin-bottom: 10px;
+  }
+
+  /* Footer und eventuelles <p> darin explizit nach links setzen */
+  footer, footer p {
+    text-align: right;
+    color: midnightblue;
+    clear: both;
+  }
+}
